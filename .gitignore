@@ -1,0 +1,8 @@
+# Output
+output/*.pdf
+
+# Typst cache
+*.pdf.cache
+
+# OS
+.DS_Store
