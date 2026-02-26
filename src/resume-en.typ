@@ -19,6 +19,9 @@
   language: "en",
   colored-headers: true,
   show-footer: true,
+  accent-color: rgb("#1a365d"),
+  font: ("Apple SD Gothic Neo", "NanumGothic", "Source Sans Pro", "Source Sans 3"),
+  header-font: ("Apple SD Gothic Neo", "NanumGothic", "Roboto"),
 )
 
 = Summary
